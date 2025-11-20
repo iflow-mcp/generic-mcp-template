@@ -1,7 +1,6 @@
 {
-    "name": "generic-mcp-template",
+    "name": "@iflow-mcp/generic-mcp-template",
     "version": "0.1.0",
-    "private": true,
     "description": "Generic MCP Server Template - A modular foundation for building MCP servers",
     "type": "module",
     "main": "build/index.js",
